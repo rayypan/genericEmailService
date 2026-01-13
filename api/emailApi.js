@@ -2,6 +2,8 @@ import nodemailer from "nodemailer";
 import { decryptPayload } from "./crypto.js";
 
 export default async function handler(req, res) {
+
+  console.log("API HIT");
   try {
     /* ========== METHOD CHECK ========== */
     if (req.method !== "POST") {
